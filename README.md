@@ -55,6 +55,30 @@ cd frontend
 NEXT_PUBLIC_API_URL=http://localhost:8080 pnpm dev
 ```
 
+## Test
+
+Run backend tests:
+
+```bash
+cd backend
+cargo test
+```
+
+Run frontend lint/build checks:
+
+```bash
+cd frontend
+pnpm lint
+pnpm build
+```
+
+Run Playwright E2E tests for the current Next.js pages:
+
+```bash
+cd frontend
+pnpm test:e2e
+```
+
 ## API
 
 - `GET /health`: checks Postgres and ClickHouse connectivity.
